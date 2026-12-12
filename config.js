@@ -9,3 +9,46 @@ document.querySelectorAll("[data-app-store-link]").forEach((el) => {
 document.querySelectorAll("[data-play-store-link]").forEach((el) => {
   el.href = PLAY_STORE_URL;
 });
+
+const highlightEl = document.querySelector("[data-typing-highlight]");
+if (highlightEl && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const words = [
+    "private info",
+    "phone numbers",
+    "credit cards",
+    "home addresses",
+    "signatures",
+    "faces & IDs",
+  ];
+  let wordIndex = 0;
+  let charIndex = words[0].length;
+  let deleting = true;
+
+  highlightEl.classList.add("is-typing");
+
+  const tick = () => {
+    const current = words[wordIndex];
+    if (deleting) {
+      charIndex -= 1;
+      highlightEl.textContent = current.slice(0, charIndex) || "\u200B";
+      if (charIndex === 0) {
+        deleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        setTimeout(tick, 280);
+        return;
+      }
+      setTimeout(tick, 42);
+    } else {
+      charIndex += 1;
+      highlightEl.textContent = current.slice(0, charIndex);
+      if (charIndex === current.length) {
+        deleting = true;
+        setTimeout(tick, 1800);
+        return;
+      }
+      setTimeout(tick, 70);
+    }
+  };
+
+  setTimeout(tick, 1800);
+}
