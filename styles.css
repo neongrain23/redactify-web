@@ -230,7 +230,6 @@ img {
   margin: 0;
   font-size: clamp(1rem, 1.4vw, 1.0625rem);
   color: var(--ink-muted);
-  max-width: 48ch;
 }
 
 .micro-meta {
