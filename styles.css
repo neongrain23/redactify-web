@@ -271,6 +271,22 @@ img {
   width: auto;
 }
 
+.band--hero .display-title {
+  font-size: clamp(3rem, 6.8vw, 4.85rem);
+}
+
+.band--hero .lead {
+  font-size: clamp(1.125rem, 1.8vw, 1.3125rem);
+}
+
+.band--hero .cta-row {
+  gap: 1rem;
+}
+
+.band--hero .store-badge svg {
+  height: 54px;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
