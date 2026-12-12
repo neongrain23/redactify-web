@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redactify — Hide what matters. Share the rest.</title>
+  <meta name="description" content="Instant photo and screenshot redaction for iPhone—processed entirely on your device.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="5" width="14" height="5" rx="1" fill="currentColor" />
+          <rect x="8" y="14" width="14" height="5" rx="1" fill="currentColor" />
+        </svg>
+        <span class="brand-name">REDACTIFY</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a class="nav-link" href="#auto-blur">Auto-Blur</a>
+        <a class="nav-link" href="#precision">Precision</a>
+        <a class="nav-link" href="#styles">Styles</a>
+        <a class="nav-link" href="#clean-share">Clean Share</a>
+        <a class="btn btn--pill btn--outline" href="https://apps.apple.com" data-app-store-link>Download</a>
+      </nav>
+
+      <details class="mobile-nav">
+        <summary class="mobile-nav-toggle">Menu</summary>
+        <nav class="mobile-nav-panel" aria-label="Mobile">
+          <a class="nav-link" href="#auto-blur">Auto-Blur</a>
+          <a class="nav-link" href="#precision">Precision</a>
+          <a class="nav-link" href="#styles">Styles</a>
+          <a class="nav-link" href="#clean-share">Clean Share</a>
+          <a class="btn btn--pill btn--outline" href="https://apps.apple.com" data-app-store-link>Download</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="band band--white band--hero">
+      <div class="container">
+        <div class="split split--hero">
+          <div class="copy-stack">
+            <h1 class="display-title">Hide what matters. Share the rest.</h1>
+            <p class="lead">Instant photo and screenshot redaction for iPhone—processed entirely on your device.</p>
+            <a class="btn btn--pill btn--solid" href="https://apps.apple.com" data-app-store-link>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16.36 12.74c-.02-2.12 1.73-3.14 1.81-3.19-.99-1.44-2.52-1.64-3.06-1.66-1.29-.13-2.54.77-3.2.77-.67 0-1.69-.75-2.79-.73-1.42.02-2.74.83-3.47 2.11-1.49 2.58-.38 6.4 1.06 8.49.71 1.02 1.55 2.17 2.65 2.13 1.07-.04 1.47-.69 2.77-.69 1.29 0 1.66.69 2.78.67 1.15-.02 1.88-1.03 2.58-2.06.82-1.19 1.15-2.35 1.17-2.41-.03-.01-2.28-.87-2.3-3.43ZM14.27 6.53c.59-.72.99-1.71.88-2.71-.85.03-1.89.57-2.5 1.28-.54.63-1.02 1.65-.89 2.62.95.07 1.92-.48 2.51-1.19Z" />
+              </svg>
+              Download on the App Store
+            </a>
+            <p class="micro-meta">iOS · 100% On-Device · No Account</p>
+          </div>
+
+          <div class="device-stage">
+            <div class="iphone">
+              <div class="iphone-screen">
+                <div class="iphone-island" aria-hidden="true"></div>
+                <img src="assets/screens/hero-overview.png" alt="Redactify iPhone editor showing a blurred face and a blacked-out phone number in a chat screenshot" width="756" height="1638" loading="eager">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="auto-blur" class="band band--gray-soft">
+      <div class="container">
+        <div class="split split--7-5">
+          <div class="device-stage">
+            <div class="iphone">
+              <div class="iphone-screen">
+                <div class="iphone-island" aria-hidden="true"></div>
+                <img src="assets/screens/auto-blur.png" alt="Redactify auto-detection highlighting faces and text lines with bounding boxes and a Redact All button" width="756" height="1638" loading="lazy">
+              </div>
+            </div>
+          </div>
+
+          <div class="copy-stack">
+            <p class="eyebrow">01 · AUTO-DETECT</p>
+            <h2 class="section-title">Faces &amp; Text, Detected</h2>
+            <p class="lead">Open any photo or screenshot and Redactify immediately highlights faces and sensitive text. Tap once to hide everything detected, or toggle individual selections before exporting.</p>
+            <a class="btn btn--square btn--solid" href="https://apps.apple.com" data-app-store-link>Download on the App Store</a>
+          </div>
+        </div>
+
+        <div class="feature-strip grid-2">
+          <div class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M4 16v2a2 2 0 0 0 2 2h2M16 20h2a2 2 0 0 0 2-2v-2" />
+              <circle cx="12" cy="11" r="3" />
+              <path d="M8.5 16.5a4.5 4.5 0 0 1 7 0" />
+            </svg>
+            <h3 class="feature-label">FACES</h3>
+            <p class="feature-desc">Recognizes faces automatically using local Apple Vision models without sending pixels off your phone.</p>
+          </div>
+
+          <div class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h10M4 17h13" />
+              <rect x="15" y="10" width="6" height="4" rx="1" />
+            </svg>
+            <h3 class="feature-label">SENSITIVE TEXT</h3>
+            <p class="feature-desc">Finds phone numbers, emails, handles, and addresses in screenshots so nothing slips through.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="precision" class="band band--white">
+      <div class="container">
+        <div class="split split--5-7">
+          <div class="copy-stack">
+            <p class="eyebrow">02 · PRECISION TOOLS</p>
+            <h2 class="section-title">Brush &amp; Box Control</h2>
+            <p class="lead">Draw crisp rectangular boxes over messages or paint freely across irregular details with an adjustable brush. Pinch to zoom in to the pixel level with instant undo at every step.</p>
+            <a class="btn btn--square btn--solid" href="https://apps.apple.com" data-app-store-link>Download on the App Store</a>
+          </div>
+
+          <div class="device-stage">
+            <div class="iphone">
+              <div class="iphone-screen">
+                <div class="iphone-island" aria-hidden="true"></div>
+                <img src="assets/screens/precision-tools.png" alt="Redactify precision editor with a resizable blackout box and Box, Brush, Size, and Undo dock" width="756" height="1638" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="styles" class="band band--gray-mid">
+      <div class="container">
+        <div class="split split--5-7">
+          <div class="copy-stack">
+            <p class="eyebrow">03 · REDACTION STYLES</p>
+            <h2 class="display-thin">Three Clean Styles</h2>
+            <p class="lead">Match the tone of every image with smooth Gaussian blur, sharp pixelation, or irreversible solid blackout. Fine-tune intensity in real time and switch styles per region.</p>
+          </div>
+
+          <div class="device-stage">
+            <div class="iphone">
+              <div class="iphone-screen">
+                <div class="iphone-island" aria-hidden="true"></div>
+                <img src="assets/screens/redaction-styles.png" alt="Redactify redaction styles screen demonstrating Blur, Pixelate, and Blackout presets with intensity slider" width="756" height="1638" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-strip grid-3">
+          <div class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="7" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+            <h3 class="feature-label">BLUR</h3>
+            <p class="feature-desc">Softens faces and backgrounds naturally while keeping the overall frame balanced.</p>
+          </div>
+
+          <div class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="4" width="7" height="7" />
+              <rect x="13" y="4" width="7" height="7" />
+              <rect x="4" y="13" width="7" height="7" />
+              <rect x="13" y="13" width="7" height="7" />
+            </svg>
+            <h3 class="feature-label">PIXELATE</h3>
+            <p class="feature-desc">Breaks sensitive regions into uniform blocks with adjustable grid size.</p>
+          </div>
+
+          <div class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="7" width="18" height="10" rx="1.5" fill="currentColor" />
+            </svg>
+            <h3 class="feature-label">BLACKOUT</h3>
+            <p class="feature-desc">Replaces covered pixels completely with flat ink for maximum document security.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="clean-share" class="band band--black">
+      <div class="container">
+        <div class="split split--7-5">
+          <div class="device-stage">
+            <div class="iphone">
+              <div class="iphone-screen">
+                <div class="iphone-island" aria-hidden="true"></div>
+                <img src="assets/screens/clean-share.png" alt="Redactify clean share sheet showing a flattened export with EXIF and location metadata stripped" width="756" height="1638" loading="lazy">
+              </div>
+            </div>
+          </div>
+
+          <div class="copy-stack">
+            <p class="eyebrow">04 · CLEAN SHARE</p>
+            <h2 class="section-title">One Tap. Zero Trace.</h2>
+            <p class="lead">Every export renders a fresh, flattened image with hidden metadata stripped before it ever reaches the iOS share sheet. Your original photo stays untouched in your library.</p>
+            <a class="btn btn--square btn--inverted" href="https://apps.apple.com" data-app-store-link>Download on the App Store</a>
+          </div>
+        </div>
+
+        <div class="feature-strip grid-3">
+          <div class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3Z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            <h3 class="feature-label">EXIF STRIPPED</h3>
+            <p class="feature-desc">Removes GPS coordinates, device model, and capture timestamps from every exported file.</p>
+          </div>
+
+          <div class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="6" width="12" height="12" rx="2" />
+              <path d="M8 6V4h12v12h-2" />
+            </svg>
+            <h3 class="feature-label">ORIGINAL SAFE</h3>
+            <p class="feature-desc">Writes only a clean copy on export so your unedited source image is never overwritten.</p>
+          </div>
+
+          <div class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 2 22 22" />
+              <path d="M8.5 16.7a5 5 0 0 1 7 0M5 13a10 10 0 0 1 5.1-2.6M14.7 10.6a10 10 0 0 1 4.3 2.4" />
+              <circle cx="12" cy="19" r="1" fill="currentColor" />
+            </svg>
+            <h3 class="feature-label">100% OFFLINE</h3>
+            <p class="feature-desc">Works in airplane mode with zero servers, accounts, or background network calls.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="band band--gray-soft site-footer">
+    <div class="container">
+      <nav class="footer-links" aria-label="Footer">
+        <a class="footer-link" href="privacy.html">Privacy Policy</a>
+        <a class="footer-link" href="#auto-blur">Auto-Blur</a>
+        <a class="footer-link" href="#styles">Styles</a>
+        <a class="footer-link" href="mailto:support@redactify.app">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a class="social-btn" href="https://apps.apple.com" data-app-store-link aria-label="Download Redactify on the App Store">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M16.36 12.74c-.02-2.12 1.73-3.14 1.81-3.19-.99-1.44-2.52-1.64-3.06-1.66-1.29-.13-2.54.77-3.2.77-.67 0-1.69-.75-2.79-.73-1.42.02-2.74.83-3.47 2.11-1.49 2.58-.38 6.4 1.06 8.49.71 1.02 1.55 2.17 2.65 2.13 1.07-.04 1.47-.69 2.77-.69 1.29 0 1.66.69 2.78.67 1.15-.02 1.88-1.03 2.58-2.06.82-1.19 1.15-2.35 1.17-2.41-.03-.01-2.28-.87-2.3-3.43ZM14.27 6.53c.59-.72.99-1.71.88-2.71-.85.03-1.89.57-2.5 1.28-.54.63-1.02 1.65-.89 2.62.95.07 1.92-.48 2.51-1.19Z" />
+          </svg>
+        </a>
+        <a class="social-btn" href="mailto:support@redactify.app" aria-label="Email Redactify support">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m3 7 9 6 9-6" />
+          </svg>
+        </a>
+        <a class="social-btn" href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="Redactify on X">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.81-5.96 6.81H1.69l7.73-8.84L1.25 2.25h6.82l4.71 6.23 5.46-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.11l11.97 15.64Z" />
+          </svg>
+        </a>
+      </div>
+
+      <p class="footer-copy">© 2026 Redactify. Processed on your device.</p>
+    </div>
+  </footer>
+</body>
+</html>
