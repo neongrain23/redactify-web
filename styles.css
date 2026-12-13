@@ -22,6 +22,10 @@
   }
 }
 
+html, body {
+  overflow-x: clip;
+}
+
 body {
   margin: 0;
   font-family: var(--font-sans);
@@ -252,6 +256,11 @@ img {
 .store-badge {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  width: 156px;
+  height: 46px;
+  background: #000000;
+  border: 1px solid #A6A6A6;
   text-decoration: none;
   border-radius: 8px;
   transition: opacity 180ms ease, transform 180ms ease;
@@ -267,12 +276,12 @@ img {
 
 .store-badge svg {
   display: block;
-  height: 46px;
+  height: 100%;
   width: auto;
 }
 
 .band--hero .display-title {
-  font-size: clamp(2.5rem, 6vw, 4.35rem);
+  font-size: clamp(2.75rem, 7vw, 4.75rem);
   letter-spacing: -0.035em;
 }
 
@@ -323,8 +332,29 @@ img {
   gap: 1rem;
 }
 
-.band--hero .store-badge svg {
+.band--hero .store-badge {
+  width: 182px;
   height: 54px;
+}
+
+@media (max-width: 820px) {
+  .band--hero .copy-stack {
+    text-align: center;
+    align-items: center;
+  }
+
+  .band--hero .cta-row {
+    justify-content: center;
+  }
+
+  .hero-line {
+    white-space: normal;
+  }
+
+  .ocr-highlight {
+    display: table;
+    margin: 0.12em auto 0;
+  }
 }
 
 .btn {
