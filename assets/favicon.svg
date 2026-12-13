@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <style>
+    .fg { stroke: #111111; }
+    .fill-fg { fill: #111111; }
+    .bg-cut { fill: #ffffff; }
+    .check { stroke: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .fg { stroke: #ffffff; }
+      .fill-fg { fill: #ffffff; }
+      .bg-cut { fill: #111111; }
+      .check { stroke: #111111; }
+    }
+  </style>
+  <!-- Document outline with folded top-left corner -->
+  <path class="fg" d="M22 8h22a4 4 0 0 1 4 4v26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="fg" d="M35 52H16a4 4 0 0 1-4-4V20L22 8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="fg" d="M12 20h10a2 2 0 0 0 2-2V8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Redaction bars -->
+  <rect class="fill-fg" x="26" y="17" width="14" height="5" rx="1"/>
+  <rect class="fill-fg" x="19" y="27" width="21" height="5" rx="1"/>
+  <rect class="fill-fg" x="19" y="35" width="21" height="5" rx="1"/>
+  <rect class="fill-fg" x="19" y="43" width="14" height="3.5" rx="1"/>
+  <!-- Checkmark badge -->
+  <circle class="bg-cut" cx="46" cy="46" r="14"/>
+  <circle class="fill-fg" cx="46" cy="46" r="11.5"/>
+  <path class="check" d="M40.5 46.5l3.6 3.6 7.4-7.6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
