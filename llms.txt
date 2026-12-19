@@ -1,0 +1,30 @@
+# Redactify
+
+> Redactify is a fast, 100% on-device PDF and photo redaction app for iOS and Android. Blackout, blur, and pixelate sensitive text, documents, license plates, and faces offline with zero cloud uploads and no account required.
+
+## Key Facts
+
+- Platforms: iOS (15.5+) and Android (8.0+)
+- Processing: 100% on-device and offline (OCR, face detection, keyword search, and export run locally)
+- Privacy: Zero cloud uploads, no account required, optional EXIF and embedded file metadata purge
+- Pricing: Free to download with optional Pro upgrades
+- Support: support@redactify.app
+
+## Core Capabilities
+
+- 1-Tap Smart OCR Text Redaction: Automatic on-device text recognition with Block, Line, and Element granularity.
+- Multi-Page PDF Document Redaction: Navigate multi-page contracts, invoices, statements, and forms with per-page drafts and permanently flattened exports.
+- Precision Bar Controls: Drag, pinch-zoom up to 8x, resize, and rotate redaction bars to match tilted scans or shipping labels, with instant undo/redo.
+- Three Redaction Styles: Solid blackout bars, smooth Gaussian blur, and crisp mosaic pixelation with tunable corner radius, feather, or intensity.
+- Keyword Search & Redact All: Highlight every occurrence of a name, number, or phrase live, toggle Exact Match, and mask every result in one tap.
+
+## Pages & Documentation
+
+- [Home](https://redactify.app/): Product overview, animated feature previews, and FAQ.
+- [Privacy Policy](https://redactify.app/privacy): On-device processing commitment, permissions, and EXIF/metadata removal.
+- [Full Machine-Readable Reference](https://redactify.app/llms-full.txt): Detailed capabilities, workflows, and frequently asked questions.
+
+## App Store Links
+
+- [Apple App Store (iOS)](https://apps.apple.com/us/app/redactify-redact-pdf-photos/id6806600287)
+- [Google Play Store (Android)](https://play.google.com/store/apps/details?id=com.redactify)

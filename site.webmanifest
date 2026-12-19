@@ -1,0 +1,21 @@
+{
+  "name": "Redactify: Redact PDF & Photos",
+  "short_name": "Redactify",
+  "description": "Fast, 100% on-device PDF and photo redaction app for iOS and Android.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/icon.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}

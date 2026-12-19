@@ -1,0 +1,69 @@
+# Redactify: Full Product & Privacy Reference
+
+> Redactify ("Redactify: Redact PDF & Photos") is an offline, on-device redaction app for iOS and Android built for permanently hiding sensitive text, numbers, faces, and license plates in PDFs, photos, and screenshots without uploading files to any server.
+
+## Overview
+
+- Website: https://redactify.app/
+- Privacy Policy: https://redactify.app/privacy
+- Apple App Store: https://apps.apple.com/us/app/redactify-redact-pdf-photos/id6806600287
+- Google Play Store: https://play.google.com/store/apps/details?id=com.redactify
+- Support Email: support@redactify.app
+- Supported Platforms: iOS 15.5+ and Android 8.0+
+- Current App Version: 2.0.3
+- Pricing Model: Free to download with optional Pro in-app upgrades
+- Account Requirement: None (no sign-up or login required)
+- Cloud Processing: None (100% on-device offline processing)
+
+## Feature Breakdown
+
+### 1. 1-Tap Smart Text Redaction (On-Device OCR)
+Redactify scans photos, screenshots, and documents locally using on-device OCR and wraps detected text in tappable highlights. Users can switch granularity on the fly between:
+- Block: Mask an entire paragraph or text group in one tap.
+- Line: Redact a single line such as a street address or email line.
+- Element: Mask an individual word, phone number, reference ID, or code.
+
+### 2. Multi-Page PDF Document Redaction
+Open multi-page contracts, NDAs, invoices, bank statements, and tax forms and navigate across every page using the built-in pager. Each page preserves its own editable redaction drafts until export. Exporting renders a permanently flattened output so masked text cannot be selected, copied, or uncovered underneath, and offers metadata purging to strip embedded file metadata.
+
+### 3. Precision Controls (Drag, Zoom, Resize & Rotate Bars)
+Align masks accurately on dense text, fine print, and angled photographs:
+- Pinch to zoom up to 8x for fingertip precision.
+- Drag bars cleanly into place.
+- Use four corner handles to rotate angles (for tilted shipping labels and scanned pages), resize dimensions, edit style, or delete layers.
+- Step backward or forward through every move, stroke, and adjustment with instant undo and redo.
+
+### 4. Redaction Styles (Blackout, Blur & Pixelate)
+Switch masking finishes per layer to match the file type:
+- Blackout: Solid opaque bars with customizable color and corner radius for legal, financial, and compliance files.
+- Blur: Smooth Gaussian blur with adjustable feather for natural face and background privacy.
+- Pixelate: Crisp digital mosaic blocks with tunable intensity for IDs, license plates, and screenshots.
+
+### 5. Keyword Search & One-Tap Redact All
+Type any name, reference ID, account number, or phrase to highlight every occurrence live across the document with real-time match counts. Toggle Exact Match for strict phrase precision so surrounding text stays untouched, then tap Redact All to mask every match in one tap using the active bar, blur, or pixelate style.
+
+## Privacy & Security Architecture
+
+- 100% On-Device Processing: OCR text recognition, keyword matching, face detection, and PDF or image redaction all execute locally on the user's phone. Files never leave the device and never touch external servers.
+- Non-Destructive Originals: Camera, photo library, and document storage permissions are only used to open files the user explicitly selects and save a newly flattened copy on export. Original files remain unmodified.
+- Metadata & EXIF Removal: Exported images and PDFs are flattened and can strip embedded file and EXIF metadata, including GPS coordinates, camera details, and timestamps.
+
+## Frequently Asked Questions
+
+### How do I permanently redact a PDF on iPhone or Android?
+Open your PDF in Redactify, tap detected text with Smart OCR, search a keyword, or place redaction bars on any page, then tap Export. Redactify permanently flattens every mask into the exported document and can purge embedded file metadata so hidden text cannot be selected, copied, or uncovered.
+
+### Does Redactify upload my documents or photos to the cloud?
+No. All OCR text recognition, face detection, keyword search, and PDF or image redaction run 100% offline on your device. No account is required, and your originals, drafts, and exports never leave your phone.
+
+### What is the difference between blackout, blur, and pixelate in Redactify?
+Blackout applies solid opaque bars with adjustable color and corner radius, ideal for legal contracts, bank statements, and sensitive text. Blur applies smooth Gaussian blur with adjustable feather for faces and backgrounds, while Pixelate creates crisp mosaic blocks for IDs, license plates, and screenshots.
+
+### How does 1-tap Smart OCR text redaction work?
+When you open a photo or screenshot, Redactify automatically scans text on-device and wraps detected regions in tappable highlights. You can switch between Block, Line, and Element granularity to hide an entire paragraph, a single line, or one phone number or code in a single tap.
+
+### Can I redact every occurrence of a name or number at once?
+Yes. Use Keyword Search to type any name, order number, or phrase and highlight every match live with match counts. Enable Exact Match for strict precision, then tap Redact All to mask every occurrence in one tap.
+
+### Is Redactify free to use, and which devices are supported?
+Redactify is free to download on iOS (15.5 or later) and Android (8.0 or later), with optional Pro upgrades available in the app for advanced workflows.
