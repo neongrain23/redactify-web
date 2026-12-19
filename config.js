@@ -15,10 +15,11 @@ if (highlightEl && !window.matchMedia("(prefers-reduced-motion: reduce)").matche
   const words = [
     "private info",
     "phone numbers",
-    "credit cards",
-    "home addresses",
+    "emails",
     "signatures",
     "faces & IDs",
+    "account numbers",
+    "license plates",
   ];
   let wordIndex = 0;
   let charIndex = words[0].length;
