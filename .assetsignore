@@ -1,0 +1,8 @@
+.git
+.agents
+.cloudflare
+.gitignore
+skills-lock.json
+.assetsignore
+.DS_Store
+node_modules
