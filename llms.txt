@@ -8,7 +8,7 @@
 - Processing: 100% on-device and offline (OCR, face detection, keyword search, and export run locally)
 - Privacy: Zero cloud uploads, no account required, optional EXIF and embedded file metadata purge
 - Pricing: Free to download with optional Pro upgrades
-- Support: support@redactify.app
+- Support: support@getredactify.app
 
 ## Core Capabilities
 
@@ -20,9 +20,9 @@
 
 ## Pages & Documentation
 
-- [Home](https://redactify.app/): Product overview, animated feature previews, and FAQ.
-- [Privacy Policy](https://redactify.app/privacy): On-device processing commitment, permissions, and EXIF/metadata removal.
-- [Full Machine-Readable Reference](https://redactify.app/llms-full.txt): Detailed capabilities, workflows, and frequently asked questions.
+- [Home](https://getredactify.app/): Product overview, animated feature previews, and FAQ.
+- [Privacy Policy](https://getredactify.app/privacy): On-device processing commitment, permissions, and EXIF/metadata removal.
+- [Full Machine-Readable Reference](https://getredactify.app/llms-full.txt): Detailed capabilities, workflows, and frequently asked questions.
 
 ## App Store Links
 

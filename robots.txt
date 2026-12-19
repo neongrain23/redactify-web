@@ -32,4 +32,4 @@ Allow: /
 User-agent: meta-externalagent
 Allow: /
 
-Sitemap: https://redactify.app/sitemap.xml
+Sitemap: https://getredactify.app/sitemap.xml

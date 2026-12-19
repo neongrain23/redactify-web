@@ -4,11 +4,11 @@
 
 ## Overview
 
-- Website: https://redactify.app/
-- Privacy Policy: https://redactify.app/privacy
+- Website: https://getredactify.app/
+- Privacy Policy: https://getredactify.app/privacy
 - Apple App Store: https://apps.apple.com/us/app/redactify-redact-pdf-photos/id6806600287
 - Google Play Store: https://play.google.com/store/apps/details?id=com.redactify
-- Support Email: support@redactify.app
+- Support Email: support@getredactify.app
 - Supported Platforms: iOS 15.5+ and Android 8.0+
 - Current App Version: 2.0.3
 - Pricing Model: Free to download with optional Pro in-app upgrades
